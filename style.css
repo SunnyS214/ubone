@@ -1,0 +1,151 @@
+body {
+font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+
+
+}
+
+
+
+
+
+/* Top Bar */
+.top-bar {
+    font-size: 0.85rem;
+    background-color: #f8f9fa; /* Light grey */
+}
+
+/* Navbar */
+.navbar {
+    border-bottom: 1px solid #eee;
+}
+
+.navbar-brand {
+    color: #333;
+}
+
+.navbar-nav .nav-link {
+    color: #555;
+    font-weight: 500;
+    margin-right: 20px;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #000;
+}
+
+.collection-btn {
+    border-radius: 0;
+    padding: 12px 30px;
+    font-size: 1rem;
+    display: inline-flex;
+    align-items: center;
+}
+
+.collection-btn i {
+    margin-left: 10px;
+}
+
+/* Hero Section (Carousel Items) */
+.hero-section {
+    position: relative;
+    overflow: hidden;
+    min-height: 600px; /* Adjust as needed */
+    background-color: #e0f2f7; /* Light blue background */
+}
+
+.hero-section .col-lg-6:first-child {
+    padding-left: 80px; /* Adjust text padding */
+}
+
+.hero-section h1 {
+    font-size: 4.5rem; /* Adjust heading size */
+    line-height: 1.1;
+    /* color: #333; */
+}
+
+.hero-section img {
+    max-height: 800px; /* Ensure images don't overflow */
+    object-fit: contain;
+    width: auto;
+    display: block;
+    margin-left: auto; /* Push image to the right */
+    margin-right: -10%; /* Overlap slightly with the edge */
+}
+
+/* Background Shapes */
+.background-shape {
+    position: absolute;
+    border-radius: 50%; /* Makes them circular */
+    z-index: 0; /* Behind the image */
+}
+
+
+
+
+
+/* Make sure the text and image are above the shapes */
+.hero-section .col-lg-6 {
+    z-index: 1;
+    position: relative; /* To make z-index effective */
+}
+
+/* Carousel controls customization (optional) */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: #333; /* Darker controls */
+    border-radius: 50%;
+    padding: 15px;
+}
+.carousel-control-prev, .carousel-control-next {
+    width: 5%; /* Make controls smaller */
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+    .hero-section .col-lg-6:first-child {
+        padding-left: 15px;
+        text-align: center;
+    }
+    .hero-section h1 {
+        font-size: 3rem;
+    }
+    /* .hero-section img {
+        margin-left: auto;
+        margin-right: auto;
+        display: block;
+        max-height: 400px;
+    } */
+    .hero-section {
+        min-height: auto;
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+    .yellow-shape, .blue-shape {
+        display: none; /* Hide shapes on smaller screens for simplicity */
+    }
+}
+
+
+.sale-label::after {
+    background-color: #6d8e6d;
+    content: "";
+    position: absolute;
+    top: 100%; /* ::after ko .sale-label ke bilkul bottom par le jayega */
+    left: 10px; /* Left edge se kitna andar chahiye */
+    
+    /* Triangle properties */
+    width: 0;
+    height: 0;
+    
+    /* CSS Triangle Trick:
+       - Bottom border ko color do (yeh triangle ki body banega)
+       - Left aur Right borders ko transparent karke, ek point/arrow banega.
+    */
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 5px solid #00db00; /* SALE box ka color */
+}

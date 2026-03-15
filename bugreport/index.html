@@ -1,0 +1,780 @@
+<style>
+    .newthebtn {
+        position: absolute;
+        left: 1.6rem;
+        top: -34px;
+        width: 100%;
+    }
+
+    #sec_col{
+        margin:0 !important;
+    }
+
+    #first_col {
+        position: relative;
+        padding: 4px 15px 18px 26px;
+        display: block;
+        border-radius: 4px;
+        margin-right: -3px !important;
+        /* background-color: #fff; */
+    }
+
+    .warrTable {
+        position: relative;
+        /* top: 50px; */
+    }
+
+    #date_search{
+        padding: 0.7rem 2rem 0.7rem 0.9rem;
+        border-radius: 0.25rem;
+        /* margin-left: 0.9rem; */
+        /* margin-top: 1.25em; */
+        margin-bottom: 0.333em;
+        border: 0px solid #fff !important;
+        color: #7e7e7e;
+        height: 37.6px;
+        background-color: white;
+        margin-top: -11px;
+    }
+
+    .search-input-div{
+        align-items: anchor-center;
+    }
+
+    @media (min-width: 768px) {
+        .col-md-8 {
+            flex: 0 0 auto;
+            width: 66.66666667%;
+            /* width: 30%; */
+        }
+    }
+</style>
+<body id="wrapper">
+    <div class="container-fluid container-title">
+        <h2 class="heading-title">
+            <i class="fas fa-home"></i>
+            <span class="black-text">&nbsp; > LABOUR </span>
+        </h2>
+    </div>
+
+    <div class="">
+        <div class="row invtblerow pb-3 position-relative amc-warrenty-con-mt">
+            <div class="add_wrnty_btn mt-0">
+                <div class="newthebtn">
+                    <button id="addwarretybtn" data-bs-toggle="tooltip" data-placement="bottom"
+                        data-bs-title="(ALT + A)" data-bs-auto-close="outside" type="button"
+                        class="hrbtns btnmargin btnpadding addbttn mt-0 newbttn_default"
+                        onclick="showModal('<?= base_url() ?>/labour/add','Add Labour')"><i
+                            class="fa fa-plus addbtn-icon" tooltip="ALT+A"></i>ADD LABOUR  ss
+                    </button>
+                </div>
+            </div>
+            <div class="mt-0 col-md-12 warrTable pt-0" id="first_col">
+                <div class="card mt-0 cardfn-margin">
+                    <div class="card-body cardContainer">
+                    
+                    <div class="row search-input-div" >
+                            <div class="col-md-3">
+                               
+                            <div class="icon-input-container resmargininline 7px" style=" ">
+                                    <i class="fa fa-calendar" aria-hidden="true"></i>
+
+                                    <input type="text" name="date_search" id="date_search" style="">
+                                    
+                                </div>
+
+                            </div>
+
+                            <div class="col-md-4">
+                                <select class="selectpicker2 multiselect" id="multi_search" name="multi_search[]" data-actions-box="true" data-live-search="true" multiple title="Please select">
+                                    <?php if(!empty($dropdownList['name'])){?>
+                                        <option disabled value="">Name</option>
+                                            <?php foreach($dropdownList['name'] as $name){?>
+                                                <option value="<?php echo 'name_'.$name['id']?>"><?php echo $name['name']?></option>
+                                        <?php } ?>
+                                    <?php } ?>
+                                    <?php if(isset($dropdownList['status'])){?>
+                                        <option disabled value="">Status</option>
+                                            <?php foreach($dropdownList['status'] as $status){?>
+                                                <option value="<?php echo 'status_'.$status['id']?>"><?php echo $status['status']?></option>
+                                        <?php } ?>
+                                <?php } ?>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="row purchase-cards-row col-md-12 ms-0">
+                            <div class="col-md-12 py-2 pt-0 indx_cntr">
+                            <div class="row mb-2">
+                                <div class="col-md-12 slider-padding" style="">
+                                    <div class="bk-slider purchase-slider">
+                                        <div class="swiper purchase_swiper purchase_swiper2" style="  postion:relative ; right:14px">
+
+                                            <div class="swiper-wrapper" id="counttask">
+                                                <div class="swiper-slide boxstart" style="display: flex;">
+                                                    <div class="col-3 resmarginbottom16px">
+                                                        <div class="col card border d-flex flex-row align-items-center indx_crd ps-1 active-list" data-statusId="1">
+                                                            <div class="card-header bg-white text-center p-1 pt-2 indx_crd2 crd-cnt ps-0"   style="color:green;cursor: pointer; ">Active</div>
+                                                            <div class="card-body text-center total_amount p-1 crd-cnt ps-1 active-counts" style="font-weight:bold;"></div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-3 resmarginbottom16px ms-4">
+                                                        <div class="col card border d-flex flex-row align-items-center indx_crd ps-1 inactive-list" data-statusId="0">
+                                                            <div class="card-header bg-white text-center p-1 pt-2 indx_crd2 crd-cnt ps-0"   style="color:red;cursor: pointer; ">Inactive</div>
+                                                            <div class="card-body text-center total_amount p-1 crd-cnt ps-1 inactive-counts" style="font-weight:bold;"></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+
+                        <div class="" id="row-1">
+
+                                <div class="col-md-12" id="first-col">
+                                    <div class="demo-html mt-0 tabpad1">
+                                        <table class="example display dataTable responsive nowrap tblalign border byEmployeeTable"
+                                            style="width: 100%;" id="example" aria-describedby="example_info">
+                                            <thead class="theadrow">
+                                                <tr>
+                                                    <th>Name</th>
+                                                    <th style="width:100px">Labour ID</th>
+                                                    <th>Wage Type</th>
+                                                    <th>Daily Wage</th>
+                                                    <th>Contact</th>
+                                                    <th>Date</th>
+                                                    <th>Role</th>
+                                                    <th>Status</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody id="append_labour">
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- start -->
+
+            <div class="content2 productcontainer col-md-8 mt-0 relative sec_col" id="sec_col" style="display: none;">
+                <div class="card mt-0">
+                    <div class="card-body">
+                        <div class="expbodysec sec-column-body">
+                            <div class="fixed-buttons-right">
+
+                                <button type="button" class="editpenbtn " data-bs-toggle="tooltip"
+                                    data-bs-placement="bottom" data-bs-title="Edit Labour Details" id="view_edit"><i
+                                        class="fa fa-edit expicon "></i></button>
+                                <button type="button" class="editpenbtn " id="delete_view" data-bs-toggle="tooltip"
+                                    data-bs-placement="bottom" data-bs-title="Delete">
+                                    <img src="../assets/img/delete.svg" alt="">
+                                </button>
+                                <button type="button"
+                                    class="contractfilter toggle_btn edittglbtn5 edittglbtn6 viewbtnByToggle "
+                                    data-bs-toggle="tooltip" data-bs-title="Toggle Table" data-bs-original-title=""
+                                    title="" data-bs-trigger="hover">
+                                    <i class="fa-solid fa-angle-left" style="font-size: 12px" aria-hidden="true"></i>
+                                </button>
+                                <span id="view_invoice"></span>
+                            </div>
+
+                            <div class="row ">
+                                <div class="col-md-12 ">
+                                    <div class="desktop desk-mrg-top20">
+                                        <div class="scroll-images custml toptea border-bott">
+                                            <div class="child mb-0 childd-tabb">
+                                                <button class="tablinks tb-links childd-tabb-links active"
+                                                    onclick="openTab(event, 'Tab1')">Preview
+                                                </button>
+                                            </div>
+
+                                            <div class="child mb-0 childd-tabb">
+                                                <button id="expandbtn"
+                                                    class="tablinks tb-links expand-button childd-tabb-links"
+                                                    data-toggle="tooltip" data-bs-title="Toggle full view"
+                                                    data-bs-custom-class="custom-tooltip" data-bs-trigger="hover"><i
+                                                        class="fa fa-expand"></i></button>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                    <div id="carouselExampleIndicators" class="carousel slide" data-bs-interval="false"
+                                        style="height: 50px;">
+                                        <div class="carousel-inner scroll-images">
+
+                                            <div class="carousel-item active">
+                                                <div class="container">
+                                                    <div class="child mb-0  " style="height:auto;">
+                                                        <button class="tablinks tabresact childd-tabb-links-carsl "
+                                                            style="width:70%" onclick="openTab(event, 'Tab1')">Preview
+                                                        </button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <button id="prevButton" class="carousel-control-prev"
+                                                style="margin-top: 10px;" type="button"
+                                                data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                                                <i class="bi bi-chevron-left icon"
+                                                    style="color:black;font-weight: bold;"></i>
+                                                <span class="visually-hidden">Previous</span>
+                                            </button>
+
+                                            <button id="nextButton" class="carousel-control-next"
+                                                style="margin-top: 10px;" type="button"
+                                                data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                                                <i class="bi bi-chevron-right icon"
+                                                    style="color:black;font-weight:bold"></i>
+                                                <span class="visually-hidden">Next</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <hr class="tab-hr">
+                                </div>
+                            </div>
+                            <div id="Tab1" class="tabcontent padtabcontnt" style="display: block;">
+                                <div class="row">
+                                    <div class="col-md-12">
+                                        <table class="details-table table-striped ">
+                                            <tbody id="previewtable">
+                                                <!-- Content for previewtable  -->
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+
+
+
+                                <div id="acitivite-tab" class="tabcontent padtabcontnt">
+                                    <div class="row">
+                                        <div class="col-md-12">
+                                            <div class="container-fluid px-0">
+                                                <div class="whole-con-act bg-white p-3" id="activities">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- <div class="tabcontent  tab2task" id="Tab2">
+                                    <div class="col-md-12">
+                                        <table class="examplet tablerestop  display nowrap responsive tblalign pt-1"
+                                            style="width: 100%;" id="renewget">
+                                            <thead class="theadrow">
+                                                <tr>
+                                                    <th>SNO</th>
+                                                    <th>Customer</th>
+                                                    <th>End Date </th>
+                                                    <th>Renewal Amount</th>
+                                                    <th>Status </th>
+                                                    <th>Renewal Sub Plan</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody id="renewtable"></tbody>
+                                        </table>
+                                    </div>
+                                </div> -->
+                                <!-- <div id="Tab3" class="tabcontent padtabcontnt" style="display: block;">
+                                    <div class="row">
+                                        <div class="col-md-12">
+                                            <table class="details-table table-striped mb-2">
+                                                <tbody id="contracttable">
+
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+                                </div> -->
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modals -->
+    <div class="modal fade pb-4" id="modal_md" role="dialog">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header hdrbg">
+                    <button type="button" class="btn-close closebtn p-3" data-bs-dismiss="modal"></button>
+                    <h5 class=" fnt_head mb-0">
+                        <b class="modal-title"></b>
+                        <div class="vertical-line">
+                            <span class="Bcgtop capsule"></span>
+                            <span class="Bcgbttm capsule"></span>
+                        </div>
+                    </h5>
+                </div>
+                <div class="modal-body">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <script>
+
+        function getDatatable() {
+            return table = $('#example').DataTable({
+
+                rowReorder: {
+                    selector: 'td:nth-child(2)'
+                },
+                language: {
+                    lengthMenu: '_MENU_',
+                    search: '',
+                    searchPlaceholder: " Search for labour ID, status or something..."
+                },
+                responsive: true,
+                dom: 'Blfrtip',
+                pageLength: 50,
+                lengthMenu: [
+                    [10, 25, 50, 100],
+                    [10, 25, 50, 100]
+                ],
+                "aaSorting": [],
+                buttons: [{
+
+                },
+
+                {
+                    text: '<i class="fa-solid fa-arrow-right-from-bracket"></i> EXPORT',
+                    extend: 'collection',
+                    buttons: [
+                        {
+                            text: '<i class="fa-regular fa-file-excel icn me-2 excel-icon"></i> EXCEL',
+                            extend: 'excel'
+                        },
+                        {
+                            text: '<i class="fa-regular fa-file-lines icn me-2 csv-icon"></i> CSV',
+                            extend: 'csvHtml5',
+                            exportOptions: {
+                                columns: ':visible',
+                                format: {
+                                    body: function (data, row, column, node) {
+                                        if(column === 0){
+                                            // Remove all HTML tags
+                                            var textOnly = data.replace(/<[^>]*>?/gm, '');
+                                            
+                                            // Extract only the "Admin" text (trim spaces/newlines)
+                                            return textOnly.trim();
+                                        }
+                                        // Modify only status column (column index 5)
+                                        if (column === 7) {
+                                            var $html = $('<div>').html(data);
+                                            var $checkbox = $html.find('input[type="checkbox"]');
+
+                                            if ($checkbox.length) {
+                                                // Checkbox found — check its "checked" attribute
+                                                return $checkbox.prop('checked') ? 'Active' : 'Inactive';
+                                            }
+                                        }
+                                        return data; // unchanged for other columns
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            text: '<i class="fa-regular fa-file-pdf icn me-2 pdf-icon"></i> PDF',
+                            extend: 'pdf',
+                            exportOptions: {
+                                columns: ':visible',
+                                format: {
+                                    body: function (data, row, column, node) {
+                                        if(column === 0){
+                                            // Remove all HTML tags
+                                            var textOnly = data.replace(/<[^>]*>?/gm, '');
+                                            
+                                            // Extract only the "Admin" text (trim spaces/newlines)
+                                            return textOnly.trim();
+                                        }
+                                        // Modify only status column (column index 5)
+                                        if (column === 7) {
+                                            var $html = $('<div>').html(data);
+                                            var $checkbox = $html.find('input[type="checkbox"]');
+
+                                            if ($checkbox.length) {
+                                                // Checkbox found — check its "checked" attribute
+                                                return $checkbox.prop('checked') ? 'Active' : 'Inactive';
+                                            }
+                                        }
+                                        return data; // unchanged for other columns
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            text: '<i class="fa-solid fa-print me-2 icn print-icon"></i> PRINT',
+                            extend: 'print',
+                            exportOptions: {
+                                columns: ':visible',
+                                format: {
+                                    body: function (data, row, column, node) {
+                                        if(column === 0){
+                                            // Remove all HTML tags
+                                            var textOnly = data.replace(/<[^>]*>?/gm, '');
+                                            
+                                            // Extract only the "Admin" text (trim spaces/newlines)
+                                            return textOnly.trim();
+                                        }
+                                        // Modify only status column (column index 5)
+                                        if (column === 7) {
+                                            var $html = $('<div>').html(data);
+                                            var $checkbox = $html.find('input[type="checkbox"]');
+
+                                            if ($checkbox.length) {
+                                                // Checkbox found — check its "checked" attribute
+                                                return $checkbox.prop('checked') ? 'Active' : 'Inactive';
+                                            }
+                                        }
+                                        return data; // unchanged for other columns
+                                    }
+                                }
+                            }
+                        },
+                    ],
+                    className: 'px-3'
+
+                }
+
+                ],
+                initComplete: function () {
+                    // Add the id and other attributes to the search input
+                    var searchInput = $('.dataTables_filter input');
+                    searchInput.attr('id', 'tablesearchinput');
+                    searchInput.attr('data-bs-toggle', 'tooltip');
+                    searchInput.attr('data-placement', 'bottom');
+                    searchInput.attr('data-bs-title', '(CTRL+F)');
+                    searchInput.attr('data-bs-auto-close', 'outside');
+                    searchInput.attr('id', 'searchtooltip');
+
+                    // Initialize tooltip
+                    new bootstrap.Tooltip(searchInput[0]);
+                }
+
+            });
+        };
+
+        function labourDetails(date='',status=''){
+            if(date==''){
+                date=$('#date_search').val();
+            }
+            $.ajax({
+                url:'<?php echo base_url('labour/list');?>',
+                data:{date:date,status:status},
+                type:'POST',
+                dataType:'json',
+                success:function(response){
+                    // console.log(response);
+                    // console.log("hiiii");
+                    var dataArray = response.list.map(function(item) {
+                        return [
+                            item.labour_name,
+                            item.id,
+                            item.wage_type,
+                            item.daily_wage,
+                            item.contact,
+                            item.date,
+                            item.role_name,
+                            item.status
+                        ];
+                    });
+                    console.log(dataArray);
+                    if ($.fn.DataTable.isDataTable('#example')) {
+                        $('#example').DataTable().destroy();
+                    }
+                    var outTable=getDatatable();
+                    outTable.clear();
+                    outTable.rows.add(dataArray);
+                    outTable.draw(false);
+                }
+            });
+            getCounts(date=$('#date_search').val());
+        }
+
+        $(document).ready(function(){
+            var start=moment().subtract(29,'days');
+            var end=moment();
+            // alert(start);
+            // alert(end);
+
+            function cb(start, end) {
+                $('#date_search span').html(start.format('MMMM D, YYYY') + ' - ' + end.format('MMMM D, YYYY'));
+            }
+
+            $('#date_search').daterangepicker({
+                startDate: start,
+                endDate: end,
+                ranges: {
+                'Today': [moment(), moment()],
+                'Yesterday': [moment().subtract(1, 'days'), moment().subtract(1, 'days')],
+                'Last 7 Days': [moment().subtract(6, 'days'), moment()],
+                'Last 30 Days': [moment().subtract(29, 'days'), moment()],
+                'This Month': [moment().startOf('month'), moment().endOf('month')],
+                'Last Month': [moment().subtract(1, 'month').startOf('month'), moment().subtract(1, 'month').endOf('month')],
+                'This Year': [moment().startOf('year'), moment().endOf('year')],
+                'Last Year': [moment().subtract(1, 'year').startOf('year'), moment().subtract(1, 'year').endOf('year')],
+                'Last 5 Years': [moment().subtract(5, 'year').startOf('year'), moment()]
+                }
+            }, cb);
+
+            cb(start, end);
+
+            labourDetails(date=$('#date_search').val());
+            //getCounts(date=$('#date_search').val());
+
+            $(".toggle_btn").click(function () {
+                var hidden_columns = [2,3,4,5];
+                var _visible = true;
+                if ($("#first_col").hasClass("col-md-12")) {
+                    // alert("hii1");
+                    $("#first_col").removeClass("col-md-12").addClass("col-md-5");
+                    _visible = false;
+                    $("#sec_col").show();
+                    $(".toggle_btn")
+                        .find("i")
+                        .removeClass("fa fa-angle-double-left")
+                        .addClass("fa fa-angle-double-right");
+                } else {
+                    // alert("hii2");
+                    $("#first_col").removeClass("col-md-5").addClass("col-md-12");
+                    $("#sec_col").hide();
+                    $(".toggle_btn")
+                        .find("i")
+                        .removeClass("fa fa-angle-double-right")
+                        .addClass("fa fa-angle-double-left");
+                    //checking if first_col is hidden or not
+                    if($('#first_col').is(':hidden')){
+                        $("#first_col").show();
+                    }
+                }
+                var _table = $("#example").DataTable();
+                // Show hide hidden columns
+                _table.columns(hidden_columns).visible(_visible, true);
+                _table.columns.adjust();
+            });
+
+            $("#expandbtn").click(function () {
+                if ($("#sec_col").hasClass("col-md-8")) {
+                    $("#sec_col").removeClass("col-md-8").addClass("col-md-12 ps-4 custom-padding-expend");
+                    $("#first_col").hide();
+                } else {
+                    $("#sec_col").removeClass("col-md-12 ps-4 custom-padding-expend").addClass("col-md-8");
+                    $("#first_col").show();
+                }
+            });
+
+            $(document).on('change','.status-change-toggle',function(){
+                var id=$(this).attr('data-id');
+                var status=$(this).is(':checked') ? 1 : 0;
+                $.ajax({
+                    type: 'POST',
+                    url: '<?= base_url() ?>/labour/updateStatus/' + id,
+                    data:{
+                        status:status
+                    },
+                    success: function (response) {
+                        showtoast('success', 'Status Updated successfully!');
+                        // if ($.fn.DataTable.isDataTable('#example')) {
+                        //     $('#example').DataTable().destroy();
+                        // }
+                        labourDetails();
+                    }
+                });
+            });
+
+            $('.selectpicker2').selectpicker('refresh');
+
+            $(document).on('change','#multi_search',function(){
+                var search=new FormData();
+                search.append('search_val[]',$(this).val());
+                // alert(typeof(search));
+                // alert(Array.isArray(search));
+                // alert(search);
+                
+                $.ajax({
+                    url:"<?php echo base_url('labour/list');?>",
+                    dataType:"json",
+                    type:"post",
+                    data:search,
+                    processData: false,  // Prevent jQuery from converting FormData to string
+                    contentType: false,  // Let browser set Content-Type automatically
+                    success:function(response){
+                        
+                        var dataArray = response.list.map(function(item) {
+                            return [
+                                item.labour_name,
+                                item.id,
+                                item.wage_type,
+                                item.daily_wage,
+                                item.contact,
+                                item.date,
+                                item.role_name,
+                                item.status
+                            ];
+                        });
+                        console.log(dataArray);
+                        if ($.fn.DataTable.isDataTable('#example')) {
+                            $('#example').DataTable().destroy();
+                        }
+                        var outTable=getDatatable();
+                        outTable.clear();
+                        outTable.rows.add(dataArray);
+                        outTable.draw(false);
+                    }
+                    // error:{}
+                });
+            });
+
+
+            $(document).on('change','#date_search',function(){
+                labourDetails(date=$(this).val());
+                // getCounts(date=$(this).val());
+            });
+
+            $(document).on('click','.active-list,.inactive-list',function(){
+                // alert("yayy");
+                var status=$(this).attr('data-statusId');
+                // status.push($(this).val());
+                labourDetails(date=$('#date_search').val(),status);
+            });
+        });
+
+        function showModal(url, title) {
+            $('#modal_md').on('shown.bs.modal', function () {
+                $('.selectpicker').selectpicker('refresh');
+            });
+            $('#modal_md').modal('show', {
+                backdrop: 'true'
+            });
+            $.ajax({
+                url: url,
+                success: function (response) {
+                    $('#modal_md .modal-title').html(title);
+                    $('#modal_md .modal-body').html(response);
+                }
+            });
+        }
+
+        function deleteData(id){
+            var tabl = $('#example').DataTable();
+            tabl.destroy();
+            $.confirm({
+                title: 'Delete Labour Details',
+                titleClass: 'custom-title',
+                content: 'Do you want to delete ?',
+                contentClass: 'custom-content',
+                type: 'red',
+                typeAnimated: true,
+                closeIcon: false,
+                buttons: {
+                    tryAgain: {
+                        text: 'Confirm',
+                        btnClass: 'btn-red custom-button',
+                        action: function () {
+                            $.ajax({
+                                type: 'POST',
+                                url: '<?= base_url() ?>/labour/delete/' + id,
+                                success: function (response) {
+                                    showtoast('success', 'Delete successfully!');
+                                    // if ($.fn.DataTable.isDataTable('#example')) {
+                                    //     $('#example').DataTable().destroy();
+                                    // }
+                                    labourDetails();
+                                    var hidden_columns = [2,3,4,5];
+                                    var _visible = true;
+                                    if (_visible) {
+                                        $("#first_col").removeClass("col-md-4").addClass("col-md-12");
+                                        // _visible = true;
+                                        $("#sec_col").hide();
+                                    }
+                                }
+                            });
+                        }
+                    },
+                    close: function () {
+                        // if ($.fn.DataTable.isDataTable('#example')) {
+                        //     $('#example').DataTable().destroy();
+                        // }
+                        labourDetails();
+                    }
+                }
+            });
+        }
+
+        function branchtaggle(id) {
+            window.onload = function () {
+                document.getElementById("Tab1").click();
+            }
+
+            fetchBranch(id);
+            var hidden_columns = [2,3,4,5];
+            var _visible = true;
+            if (_visible) {
+                $("#first_col").removeClass("col-md-12").addClass("col-md-4");
+                _visible = false;
+                $("#sec_col").show();
+
+
+
+                $("#toggle_btn")
+                    .find("i")
+                    .removeClass("fa fa-angle-double-left")
+                    .addClass("fa fa-angle-double-right");
+            } else {
+                $("#first_col").removeClass("col-md-4").addClass("col-md-12");
+                _visible = true;
+                $("#sec_col").hide();
+                $("#toggle_btn")
+                    .find("i")
+                    .removeClass("fa fa-angle-double-right")
+                    .addClass("fa fa-angle-double-left");
+            }
+            var _table = $("#example").DataTable();
+            //Show hide hidden columns
+            _table.columns(hidden_columns).visible(_visible, true);
+            _table.columns.adjust();
+        }
+
+        function fetchBranch(id) {
+            $.ajax({
+                type: 'GET',
+                url: '<?= base_url() ?>/labour/view/' + id,
+                dataType: 'json',
+                success: function (result) {
+                    $('#previewtable').html(result);
+                    // $('#renewtable').html(result.table1);
+                    $('#view_edit').attr('onclick', `showModal('<?= base_url() ?>/labour/edit/${id}', 'Edit Labour details')`);
+                    $('#delete_view').attr('onclick', `deleteData(${id})`);
+                }
+            });
+        }
+
+        function getCounts(date=''){
+            if(date==''){
+                date=$('#date_search').val();
+            }
+            $.ajax({
+                url: '<?= base_url() ?>/labour/getCounts',
+                type: 'POST',
+                dataType: 'json',
+                data:{date:date},
+                success: function (result) {
+                    console.log(result);
+                    $('.active-counts').text(result.active);
+                    $('.inactive-counts').text(result.inactive);
+                }
+            });
+        }
+    </script>
+</body>

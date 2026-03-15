@@ -1,0 +1,1623 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UBONE - Fashion Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+
+
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Neucha&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <!-- icons -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="path/to/feather-icons.css">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        feather.replace();
+    </script>
+
+
+
+<style>
+
+        .rotated-text {
+            /* Text ko 90 degrees clockwise rotate karega */
+            transform: rotate(-90deg); 
+           
+            transform-origin: left top; 
+            
+        }
+    </style>
+
+</head>
+
+<body id="top">
+
+
+
+
+
+
+
+
+    <!-- header -->
+    <div class="top-bar  " style="position: relative;   ">
+        <div class="py-3" style="display: flex; justify-content: center;  gap: 230px; background-color: white;">
+            <div style="  font-weight: 500;  color: rgb(90, 90, 90); ">
+                ORDER ONLINE CALL US <a href="tel:+9087653214" class="text-decoration-none text-dark">+90 8765 3214
+            </div>
+
+            <div style="  font-weight: 600; color: rgb(97, 97, 97);">
+                SUMMER SALE DISCOUNT 70% UP TO OFF.
+            </div>
+            <div style="  font-weight: 400; color: rgb(73, 73, 73);  display: flex;  flex-direction: row;  gap: 20px;">
+                <!-- <span style=" color: rgb(80, 80, 80); " class="me-2">INR ₹</span> -->
+
+
+                <span class="dropdown">
+                    <a style="color: black;" class="dropdown-toggle text-decoration-none " href="#" role="button"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+                        INR ₹
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">India | INR ₹ </a></li>
+                            <li><a class="dropdown-item" href="#">Spanish </a></li>
+                        </ul>
+                </span>
+
+                <span class="dropdown">
+                    <a style="color: black;" class="dropdown-toggle text-decoration-none " href="#" role="button"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+                        ENGLISH
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Hindi </a> </li>
+                            <li><a class="dropdown-item" href="#">Spanish </a></li>
+                        </ul>
+                </span>
+            </div>
+        </div>
+
+
+
+        <!-- copied code  -->
+
+   <!-- sub home page -->
+        <div id="home_menu" class="w-100"
+            style="   position: absolute; background-color: rgb(255, 255, 255);     top: 170px;  visibility: hidden;  display: flex; z-index: 2; justify-content: space-evenly; padding: 50px; transition: opacity 0.3s ease;  ">
+
+            <div class="cardst" style="display: flex; gap: 20px; justify-content: center; align-items: center; ">
+
+             
+                <!-- minmal card -->
+                <div class="cardt" style="display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 15px; position: relative; ">
+ 
+                    <div class="new-lable" style="transform: rotate(-45deg); position: absolute; top: 21px; left: 0px; z-index: 2;">
+                    <span style="background-color: red; color: white; font-weight: 500; padding: 0px 20px; max-width:  900px;">NEW</span>
+                </div>
+
+
+                    <div class="img">
+                        <img src="./assets/home_hover/minimla.png"  height="300px" alt="">
+                    </div>
+                    <div class="name">
+                        <span style="font-weight: 600;   ">20 Minimal</span>
+                    </div>
+                </div>
+
+
+
+<!--  earbuds card -->
+                <div class="cardt" style="display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 15px; position: relative; ">
+ 
+                    <div class="new-lable" style="transform: rotate(-45deg); position: absolute; top: 21px; left: 0px; z-index: 2;">
+                    <span style="background-color: red; color: white; font-weight: 500; padding: 0px 20px; max-width:  900px;">NEW</span>
+                </div>
+
+
+                    <div class="img">
+                        <img src="./assets/home_hover/earbuds.png"  height="300px" alt="">
+                    </div>
+                    <div class="name">
+                        <span style="font-weight: 600;   ">16 Earbuds</span>
+                    </div>
+                </div>
+
+
+<!--jwelllery card -->
+                <div class="cardt" style="display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 15px; position: relative; ">
+ 
+                    <div class="new-lable" style="transform: rotate(-45deg); position: absolute; top: 21px; left: 0px; z-index: 2;">
+                    <span style="background-color: red; color: white; font-weight: 500; padding: 0px 20px; max-width:  900px;">NEW</span>
+                </div>
+
+
+                    <div class="img">
+                        <img src="./assets/home_hover/jwellery.png"  height="300px" alt="">
+                    </div>
+                    <div class="name">
+                        <span style="font-weight: 600;   ">18 Jewellery store</span>
+                    </div>
+                </div>
+
+                                <!-- market store card -->
+               <a href="./Masalamarket.html" style="color: #252424;">
+                 <div class="cardt" style="display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 15px; position: relative; ">
+ 
+                    <div class="new-lable" style="transform: rotate(-45deg); position: absolute; top: 21px; left: 0px; z-index: 2;">
+                    <span style="background-color: red; color: white; font-weight: 500; padding: 0px 20px; max-width:  900px;">NEW</span>
+                </div>
+
+
+                    <div class="img">
+                        <img src="./assets/home_hover/market_.png"  height="300px" alt="">
+                    </div>
+                    <div class="name">
+                        <span style="font-weight: 600;  color: #000; ">16 Market store</span>
+                    </div>
+                </div>
+               </a>
+
+                <!-- fashion card -->
+                <div class="cardt" style="display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 15px; position: relative; ">
+ 
+                    <div class="new-lable" style="transform: rotate(-45deg); position: absolute; top: 21px; left: 0px; z-index: 2;">
+                    <span style="background-color: red; color: white; font-weight: 500; padding: 0px 20px; max-width:  900px;">NEW</span>
+                </div>
+
+
+                    <div class="img">
+                        <img src="./assets/home_hover/fashion.png"  height="300px" alt="">
+                    </div>
+                    <div class="name">
+                        <span style="font-weight: 600;   ">1 Fashion</span>
+                    </div>
+                </div>
+
+
+                
+            </div>
+
+        </div>
+
+
+
+        <!-- sub shop page -->
+        <div id="shop_menu" class="w-100"
+            style="   position: absolute; background-color: rgb(255, 255, 255);     top: 170px;  visibility: hidden;  display: flex; z-index: 2; justify-content: space-evenly; padding: 50px; transition: opacity 0.3s ease;  ">
+
+
+
+            <!-- Header & Footer -->
+            <div style="border-right: 1px solid rgb(210, 200, 200);" class="col-lg-2 mega-menu-list">
+                <h6 class="text-uppercase mb-3 mt-3    style=" color: black; font-weight: 600;""
+                    style="color: black; font-weight: 600;">Header & Footer</h6>
+                <ul class="list-unstyled" style="font-weight: 500; font-size: 23px; color: rgb(93, 93, 93);">
+                    <li>Header (Transparent)</li>
+                    <li>Header (Center-logo)</li>
+                    <li>Header (Top link)</li>
+                    <li>Header (Bottom menu)</li>
+                    <li>Header (Bottom menu 2)</li>
+                    <li>Footer (Newsletter)</li>
+                    <li>Footer (Food menu)</li>
+                    <li>Footer (Without menu)</li>
+                </ul>
+            </div>
+
+            <!-- Product layout< -->
+            <div style="border-right: 1px solid rgb(210, 200, 200);" class="col-lg-2 mega-menu-list">
+                <h6 class="text-uppercase mb-3 mt-3" style="color: black; font-weight: 600;">Product layout</h6>
+                <ul class="list-unstyled" style="font-weight: 500; font-size: 23px; color: rgb(93, 93, 93);">
+                    <li>Grid 1 column (Gallery swatch) <span class="new-badge">NEW</span></li>
+                    <li>Grid 2 column (Gallery swatch) <span class="new-badge">NEW</span></li>
+                    <li>Left thumbnails</li>
+                    <li>Bottom thumbnails</li>
+                    <li>Horizontal slider</li>
+                    <li>Tab horizontal</li>
+                    <li>Tab verticle</li>
+                    <li>Tab collapsible</li>
+                </ul>
+            </div>
+
+            <!-- Product features -->
+            <div style="border-right: 1px solid rgb(210, 200, 200);" class="col-lg-2 mega-menu-list">
+                <h6 class="text-uppercase mb-3 mt-3" style="color: black; font-weight: 600;">Product features</h6>
+                <ul class="list-unstyled" style="font-weight: 500; font-size: 23px; color: rgb(93, 93, 93);">
+                    <li>Product video</li>
+                    <li>Product 3d</li>
+                    <li>Swatch (Custom)</li>
+                    <li>Swatch (Dropdown) <span class="new-badge">NEW</span></li>
+                    <li>Swatch (Image) <span class="new-badge">NEW</span></li>
+                    <li>Complimentary products</li>
+                    <li>Ask a question</li>
+                    <li>Estimated delivery</li>
+                </ul>
+            </div>
+
+            <!-- Shop layout -->
+            <div style="border-right: 1px solid rgb(210, 200, 200);" class="col-lg-2 mega-menu-list">
+                <h6 class="text-uppercase  mb-3 mt-3" style="color: black; font-weight: 600;">Shop layout</h6>
+                <ul class="list-unstyled" style="font-weight: 500; font-size: 23px; color: rgb(93, 93, 93);">
+                    <li>Left sidebar</li>
+                    <li>List right sidebar</li>
+                    <li>List full</li>
+                    <li>List left sidebar</li>
+                    <li>Grid right sidebar <span class="new-badge">NEW</span></li>
+                    <li>Sub collection</li>
+                    <li>Filter sidebar (drawer)</li>
+                    <li>Infinite scroll <span class="new-badge">NEW</span></li>
+                </ul>
+            </div>
+
+            <!-- iamge div -->
+            <div style="" class="">
+                <div class="px-5">
+                    <img style="" height="300px" src="./assets//discount_modal.png" alt="Sale 50% Off">
+
+
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- sub page pages -->
+        <div id="pages_menu" class="subpage  "
+            style="position: absolute; background-color: white; right: 400px; top: 170px; display: flex; justify-content: center; align-items: center;   z-index: 2; visibility: hidden; padding: 30px;  border-radius: 5px; ">
+
+
+            <ul class="list-unstyled" style="font-weight: 500; font-size: 23px; color: rgb(93, 93, 93);">
+                <h6 class="text-uppercase    style=" color: black; font-weight: 600;""
+                    style="color: black; font-weight: 600;">Custom Section</h6>
+                <li>About us</li>
+                <li>Conctact us</li>
+                <li>Faq's</li>
+                <li>Shipping return</li>
+                <li>Store location</li>
+                <li>Privacy</li>
+                <li>Terms & Condition</li>
+                <li>Page not found</li>
+            </ul>
+
+        </div>
+
+
+
+
+
+
+
+
+    </div>
+
+
+    <div class="nav_hero">
+
+
+
+        <!-- back image -->
+        <img id="model_img" style="position: absolute;" src="./assets/men_modal.webp" class="img-fluid"
+            alt="Fashion Model 1">
+
+
+        <!-- category -->
+        <div class="category"
+            style=" cursor: pointer; display: flex; flex-direction: row;  gap: 20px; justify-content: start; 
+                            font-weight: 400; font-size: 25px; position: absolute; bottom: 0px; left: 200px ; padding-left: 0px;">
+
+            <span id="cat_women">WOMEN</span>
+
+            <span id="cat_men" style="border-bottom: 3px solid black;">MEN</span>
+            <span id="cat_children">CHILDREN</span>
+        </div>
+
+
+
+        <!-- navbar -->
+        <!-- background-color: #E0F2F7; -->
+        <nav class="navbar navbar-expand-lg   py-3 "
+            style=" display: flex; flex-direction: row; border: none; justify-content: space-evenly;  padding-left: 60px;">
+            <!-- left navbar ubon icon   -->
+            <div class="ubone" style="position: relative; left: 80px;    ">
+                <a class="navbar-brand fs-2 fw-bold" href="#"> <img style="width: 120px;"
+                        src="//mb-demo1.myshopify.com/cdn/shop/files/logo-9.png" alt="">
+
+            </div>
+
+
+            <!-- middle div navbar -->
+            <div class="container"
+                style=" cursor: pointer;  display: flex; flex-direction: row; justify-content: space-around; font-weight: 500;  position: relative;  left: 250px; ">
+
+                <div class="collapse navbar-collapse" id="navbarNav"
+                    style="  display: flex; flex-direction:  row;  justify-content: center; gap: 55px; font-weight: 500; padding: 20px; font-size: 23px;  position: relative; left: 50px;  ">
+
+                    <span
+                        style=" padding: 3px;   font-weight: 300;  position: absolute; top: 4px; left: 530px ;   border-bottom-left-radius: 1px; "
+                        class="badge bg-success ">SALE</span>
+                    <span id="nav_home" className="">Home</span>
+                    <span id="nav_shop" className="">Shop</span>
+                    <span className="">Products</span>
+                    <span className="">Blogs</span>
+                    <span className="" id="nav_page">Pages</span>
+
+
+                </div>
+
+            </div>
+
+            <!-- left div navbar -->
+            <div class="" style="display: flex; flex-direction: row; gap: 20px;  margin-left: 350px;">
+                <a class="nav-link me-3" href="#" style="display: flex; flex-direction: row;"> <img height="25px"
+                        style="display: flex; flex-direction: row;" src="./assets//icon/search_icon.png" alt="">
+                    <a class="nav-link me-3" href="#" style="display: flex; flex-direction: row; gap: 5px;"> <img
+                            height="30px" src="./assets//icon/person_icon.png" alt="">
+                        <a class="nav-link me-3" href="#" style="display: flex; flex-direction: row; gap: 5px;"> <img
+                                height="27px" src="./assets//icon/heart_icon.png" alt=""> <span
+                                style="font-weight: 600 ; font-size: 10px;">0</span>
+                            <a class="nav-link me-3" href="#" style="display: flex; flex-direction: row; gap: 5px;">
+                                <img height="25px " style="" src="./assets//icon/shop bag 2.png" alt=""><span
+                                    style="font-weight: 600 ; font-size: 2px; margin-left: 0px;">0</span>
+                                <!-- <a class="nav-link" href="#"><i class="bi bi-person"></i> -->
+                                <!-- <a class="nav-link me-3" href="#"><i class="bi bi-heart"></i>0
+                    <a class="nav-link me-3" href="#"><i class="bi bi-cart"></i>0 -->
+            </div>
+
+        </nav>
+
+
+
+        <!-- hero -->
+        <!-- hero opacity 0 -->
+        <div id="heroCarousel" style="opacity: 1;" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+
+
+
+
+
+                    <div class="container-fluid hero-section p-0 d-flex align-items-center"
+                        style="background:none;  position: relative">
+
+                        <div class="row w-100 mx-0 ">
+
+
+
+                            <!-- small heading -->
+                            <p id="small_heading" class=" mb-5"
+                                style="font-size: 27px; font-weight: 500; color: rgb(49, 49, 49);   position: relative; left: 170px;">
+                                IN A WORLD FULL OF TRENDS.</p>
+
+
+                            <div style="position: relative; margin-left: 150px;   
+                        display: flex;" class="col-lg-6 d-flex flex-column justify-content-center ">
+
+
+                                <!-- h1 heading -->
+                                <h1 id="big_heading" class="display-3  mb-4  "
+                                    style="font-weight: 600; line-height: 0.9;"> Fashion fade <br> style is eteranal.
+                                </h1>
+
+
+
+                                <!-- imag collection button -->
+                                <a href="#" class="btn  collection-btn mt-5"
+                                    style="font-weight: 400; color: rgb(255, 255, 255); max-width: 180px; font-size: 25px; padding: 10px ;  position: relative; background-color: black; border-radius: 6px;">Collection
+                                    <img style="position: absolute; right: 40px; top: 19px; color: aliceblue; "
+                                        width="100" height="20" src="./assets/icon/image copy.png" alt="right" />
+                                </a>
+
+
+
+
+                            </div>
+
+
+
+
+
+
+                        </div>
+
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+
+    </div>
+
+
+    <!-- page2 -->
+    <div class="page2 " style="margin-top: 350px;">
+        <div class=""
+            style="display: flex; flex-direction: row; justify-content: space-evenly; border-bottom: 1px solid rgb(187, 187, 187); padding-bottom: 80px;">
+
+            <!-- box1 -->
+            <div style=" height: 190px; padding: 20px; display: flex; align-items: center; width: 400px;" class=" ">
+                <h1 style="font-weight: 400;">Latest shopping <br> related <span
+                        style="font-weight: 700; border-bottom: 3px solid black;">offers</span> </h1>
+            </div>
+
+            <!-- box 2 -->
+            <div style=" background-color: rgb(241, 241, 241);  display: flex; align-items: start;  width: 400px;  flex-direction: column; padding: 25px; gap: 12px; line-height: 1; border-radius: 5px;"
+                class=" ">
+                <span style="font-size: 25px; font-weight: 700; ">Hot under $100</span>
+                <span style="  font-size: 22px; font-weight: 600; color: gray;">Trending this week </span>
+                <button style="background-color: black; color: white; padding: 8px; font-weight: 500;"> SHOP
+                    NOW</button>
+            </div>
+
+            <!-- box 3 -->
+            <div style=" background-color: rgb(241, 241, 241); display: flex; align-items: start;  width: 400px;  flex-direction: column; padding: 25px; gap: 12px; line-height: 1; border-radius: 5px;"
+                class=" ">
+                <span style="font-size: 25px; font-weight: 700; ">Flat 50% off</span>
+                <span style="  font-size: 22px; font-weight: 600; color: gray;">Season collection </span>
+                <button style="background-color: black; color: white; padding: 10px;  font-weight: 500;"> SHOP
+                    NOW</button>
+            </div>
+
+
+            <!-- box 4 -->
+            <div style="background-color: rgb(241, 241, 241);  display: flex; align-items: start;  width: 400px;  flex-direction: column; padding: 25px; gap: 12px; line-height: 1; border-radius: 5px;"
+                class=" ">
+                <span style="font-size: 25px; font-weight: 700; ">Season sale</span>
+                <span style="  font-size: 22px; font-weight: 600; color: gray;">Popular collection </span>
+                <button style="background-color: black; color: white; padding: 8px; font-weight: 500;"> SHOP
+                    NOW</button>
+            </div>
+
+
+
+        </div>
+
+
+        <div class="catgories" style="padding-top: 80px;">
+
+            <div class="header"
+                style="display: flex; justify-content: center; display: flex; flex-direction: column; align-items: center; line-height: 1.5;">
+                <span style="font-size: 22px; font-weight: 500;  color: grey;">Follow the most popular trends <br>
+                </span>
+                <span style="font-size: 50px; font-weight: 700;">Explore top categories </span>
+            </div>
+
+            <div style="display: flex; flex-direction: row;  justify-content: center;  gap: 60px; padding-bottom: 50px; margin-top: 50px;"
+                class="images  items imges">
+
+                <!-- iamge 1 -->
+                <div class="image" style="   position: relative;">
+                    <div class="heading"
+                        style="display: flex; flex-direction: row; justify-content: space-evenly; gap: 170px;  position: absolute; padding: 20px; top: 20px; ">
+                        <!-- name -->
+                        <div class="name" style="line-height: 1.2;">
+
+                            <span style="color: rgb(0, 0, 0); font-size: 30px;">SHIRT </span> <br>
+                            <span style="color: grey; font-weight: 500;">12 Items </span>
+                        </div>
+
+                        <!-- arrow i con -->
+                        <div class="uparrow">
+                            <img style="background-color: rgb(22, 22, 22); padding: 5px; border-radius: 50px;"
+                                height="40px" src="./assets/icon/image copy.png" alt="right" />
+                        </div>
+                    </div>
+                    <div class="img">
+                        <img src="./assets/categories/shirt.png" width="350px" alt="">
+                    </div>
+                </div>
+
+                <!-- img 2 -->
+                <div class="image" style="  position: relative;">
+                    <div class="heading"
+                        style="display: flex; flex-direction: row; justify-content: space-evenly; gap: 170px;  position: absolute; padding: 25px;  bottom: 30px;">
+                        <!-- name -->
+                        <div class="name" style="line-height: 1.2;">
+
+                            <span style="color: rgb(8, 8, 8); font-size: 30px;">SHOES </span> <br>
+                            <span style="color: grey; font-weight: 500;">12 Items </span>
+                        </div>
+
+                        <!-- arrow i con -->
+                        <div class="uparrow">
+                            <img style="background-color: rgb(14, 14, 14); padding: 5px; border-radius: 50px;"
+                                height="40px" src="./assets/icon/image copy.png" alt="right" />
+                        </div>
+                    </div>
+                    <div class="img">
+                        <img src="./assets/categories/sandal.png" width="350px" alt="">
+                    </div>
+                </div>
+
+                <!-- img 3 -->
+                <div class="image" style="  position: relative;">
+                    <div class="heading"
+                        style="display: flex; flex-direction: row; justify-content: space-evenly; gap: 170px;  position: absolute; padding: 20px; top: 20px; ">
+                        <!-- name -->
+                        <div class="name" style="line-height: 1.2;">
+
+                            <span style="color: rgb(15, 15, 15); font-size: 30px;">BAG </span> <br>
+                            <span style="color: grey; font-weight: 500;">12 Items </span>
+                        </div>
+
+                        <!-- arrow i con -->
+                        <div class="uparrow">
+                            <img style="background-color: rgb(12, 12, 12); padding: 5px; border-radius: 50px;"
+                                height="40px" src="./assets/icon/image copy.png" alt="right" />
+                        </div>
+                    </div>
+                    <div class="img">
+                        <img src="./assets/categories/bag.png" width="350px" alt="">
+                    </div>
+                </div>
+
+
+                <!-- img 4 -->
+                <div class="image" style="  position: relative;">
+                    <div class="heading"
+                        style="display: flex; flex-direction: row; justify-content: space-evenly; gap: 120px;  position: absolute; padding: 25px;  bottom: 30px;">
+                        <!-- name -->
+                        <div class="name" style="line-height: 1.2;">
+
+                            <span style="color: rgb(17, 17, 17); font-size: 30px;">GLASSES </span> <br>
+                            <span style="color: grey; font-weight: 500;">12 Items </span>
+                        </div>
+
+                        <!-- arrow i con -->
+                        <div class="uparrow">
+                            <img style="background-color: rgb(17, 17, 17); padding: 5px; border-radius: 50px;"
+                                height="40px" src="./assets/icon/image copy.png" alt="right" />
+                        </div>
+                    </div>
+                    <div class="img">
+                        <img src="./assets/categories/sunglass.png" width="350px" alt="">
+                    </div>
+                </div>
+
+
+
+
+
+
+
+            </div>
+        </div>
+    </div>
+
+<!-- page 3 -->
+    <div class="page3 " style="background-color: #F7F7F7; padding: 120px;">
+        <div class="mainP">
+
+
+            <!-- nav header -->
+            <div class="headerT " style="display: flex;  justify-content:space-between">
+
+                <div class="left-nav" style="line-height: 1.3;">
+                    <span style="font-size: 22px; font-weight: 500; color: rgb(121, 117, 117);">We have occasion
+                        covered</span> <br>
+                    <span style="font-size: 40px; font-weight: 600;">Featured products</span>
+                </div>
+
+                <div class="right-nav" style="display: flex; gap: 20px;">
+                    <!-- box -->
+                    <div class="box1"
+                        style=" width: 90px; border: 1px solid rgb(204, 202, 202);  padding: 9px; display: flex; justify-content: center; flex-direction: column; align-items: center;">
+
+                        <span style="font-size: 25px;">1544 </span>
+                        <h6 style="color: gray;">DAY</h6>
+                    </div>
+
+                    <!-- box -->
+                    <div class="box1"
+                        style=" width: 90px; border: 1px solid rgb(204, 202, 202);  padding: 9px; display: flex; justify-content: center; flex-direction: column; align-items: center;">
+
+                        <span style="font-size: 25px;">1544 </span>
+                        <h6 style="color: gray;">DAY</h6>
+                    </div>
+
+                    <!-- box -->
+                    <div class="box1"
+                        style=" width: 90px; border: 1px solid rgb(204, 202, 202);  padding: 9px; display: flex; justify-content: center; flex-direction: column; align-items: center;">
+
+                        <span style="font-size: 25px;">1544 </span>
+                        <h6 style="color: gray;">DAY</h6>
+                    </div>
+
+
+                    <!-- box -->
+                    <div class="box1"
+                        style=" width: 90px; border: 1px solid rgb(204, 202, 202);  padding: 9px; display: flex; justify-content: center; flex-direction: column; align-items: center;">
+
+                        <span style="font-size: 25px;">1544 </span>
+                        <h6 style="color: gray;">DAY</h6>
+                    </div>
+
+
+
+                </div>
+            </div>
+
+
+            <!-- herosection-products -->
+            <div class="hero mt-5" style="display: flex; flex-direction: column; gap: 50px;">
+
+                <!--  items row 1 -->
+                <div class="items-row1"  style="display: flex; justify-content: space-evenly; gap: 50px;">
+
+                    <!-- item 1 -->
+                    <div class="item" style="width: 270px;">
+                        <div class="img">
+                            <img height="350px" src="./assets/featuresProductsImages/shirtgrey.png" alt="">
+                        </div>
+                        <div class="item-fotter mt-3"
+                            style="display: flex; flex-direction: column; justify-content: center;  align-items: center;">
+
+                            <div class="name" style="font-weight: 600;" > Color print T-shirt </div>
+
+                            <div class="price" style="font-weight: 600; color: grey; display: flex; gap: 15px;"><span>Rs 1900.00  </span> <del>Rs 4000.00</del> </div>
+
+                            <div class="colors" style="display: flex; flex-direction: row; gap: 9px;">
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(245, 0, 0); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(245, 229, 0); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(0, 57, 245); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(204, 0, 245); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    
+                    <!-- item 1 -->
+                    <div class="item" style="width: 270px;">
+                        <div class="img">
+                            <img height="350px" src="./assets/featuresProductsImages/image.png" alt="">
+                        </div>
+                        <div class="item-fotter mt-3"
+                            style="display: flex; flex-direction: column; justify-content: center;  align-items: center;">
+
+                            <div class="name" style="font-weight: 600;" > Color print T-shirt </div>
+
+                            <div class="price" style="font-weight: 600; color: grey; display: flex; gap: 15px;"><span>Rs 1900.00  </span> <del>Rs 4000.00</del> </div>
+
+                            <div class="colors" style="display: flex; flex-direction: row; gap: 9px;">
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(138, 255, 158); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(3, 202, 202); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(240, 150, 205); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(174, 229, 162); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    
+                    <!-- item 1 -->
+                    <div class="item" style="width: 270px;">
+                        <div class="img">
+                            <img height="350px" src="./assets/featuresProductsImages/image copy.png" alt="">
+                        </div>
+                        <div class="item-fotter mt-3"
+                            style="display: flex; flex-direction: column; justify-content: center;  align-items: center;">
+
+                            <div class="name" style="font-weight: 600;" > Color print T-shirt </div>
+
+                            <div class="price" style="font-weight: 600; color: grey; display: flex; gap: 15px;"><span>Rs 1900.00  </span> <del>Rs 4000.00</del> </div>
+
+                            <div class="colors" style="display: flex; flex-direction: row; gap: 9px;">
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(58, 57, 57); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(194, 51, 163); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(98, 123, 206); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(146, 219, 162); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    
+                    <!-- item 1 -->
+                    <div class="item" style="width: 270px;">
+                        <div class="img">
+                            <img height="350px" src="./assets/featuresProductsImages/image copy 3.png" alt="">
+                        </div>
+                        <div class="item-fotter mt-3"
+                            style="display: flex; flex-direction: column; justify-content: center;  align-items: center;">
+
+                            <div class="name" style="font-weight: 600;" > Color print T-shirt </div>
+
+                            <div class="price" style="font-weight: 600; color: grey; display: flex; gap: 15px;"><span>Rs 1900.00  </span> <del>Rs 4000.00</del> </div>
+
+                            <div class="colors" style="display: flex; flex-direction: row; gap: 9px;">
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(0, 3, 209); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(59, 56, 1); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(186, 196, 230); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(157, 142, 160); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    
+                    <!-- item 1 -->
+                    <div class="item" style="width: 270px;">
+                        <div class="img">
+                            <img height="350px" src="./assets/featuresProductsImages/image copy 2.png" alt="">
+                        </div>
+                        <div class="item-fotter mt-3"
+                            style="display: flex; flex-direction: column; justify-content: center;  align-items: center;">
+
+                            <div class="name" style="font-weight: 600;" > Color print T-shirt </div>
+
+                            <div class="price" style="font-weight: 600; color: grey; display: flex; gap: 15px;"><span>Rs 1900.00  </span> <del>Rs 4000.00</del> </div>
+
+                            <div class="colors" style="display: flex; flex-direction: row; gap: 9px;">
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(236, 150, 210); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(117, 112, 35); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(169, 183, 231); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(49, 179, 240); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                
+                <!--  items row 1 -->
+                <div class="items-row1"  style="display: flex; justify-content: space-evenly; gap: 50px;">
+
+                    <!-- item 1 -->
+                    <div class="item" style="width: 270px;">
+                        <div class="img">
+                            <img height="350px" src="./assets/featuresProductsImages/image copy 4.png" alt="">
+                        </div>
+                        <div class="item-fotter mt-3"
+                            style="display: flex; flex-direction: column; justify-content: center;  align-items: center;">
+
+                            <div class="name" style="font-weight: 600;" > Color print T-shirt </div>
+
+                            <div class="price" style="font-weight: 600; color: grey; display: flex; gap: 15px;"><span>Rs 1900.00  </span> <del>Rs 4000.00</del> </div>
+
+                            <div class="colors" style="display: flex; flex-direction: row; gap: 9px;">
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(119, 87, 117); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(39, 119, 172); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(159, 182, 255); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(187, 152, 194); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    
+                    <!-- item 1 -->
+                    <div class="item" style="width: 270px;">
+                        <div class="img">
+                            <img height="350px" src="./assets/featuresProductsImages/image copy 5.png" alt="">
+                        </div>
+                        <div class="item-fotter mt-3"
+                            style="display: flex; flex-direction: column; justify-content: center;  align-items: center;">
+
+                            <div class="name" style="font-weight: 600;" > Color print T-shirt </div>
+
+                            <div class="price" style="font-weight: 600; color: grey; display: flex; gap: 15px;"><span>Rs 1900.00  </span> <del>Rs 4000.00</del> </div>
+
+                            <div class="colors" style="display: flex; flex-direction: row; gap: 9px;">
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(158, 106, 106); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(167, 159, 53); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(152, 98, 168); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(0, 0, 0); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    
+                    <!-- item 1 -->
+                    <div class="item" style="width: 270px;">
+                        <div class="img">
+                            <img height="350px" src="./assets/featuresProductsImages/image copy 6.png" alt="">
+                        </div>
+                        <div class="item-fotter mt-3"
+                            style="display: flex; flex-direction: column; justify-content: center;  align-items: center;">
+
+                            <div class="name" style="font-weight: 600;" > Color print T-shirt </div>
+
+                            <div class="price" style="font-weight: 600; color: grey; display: flex; gap: 15px;"><span>Rs 1900.00  </span> <del>Rs 4000.00</del> </div>
+
+                            <div class="colors" style="display: flex; flex-direction: row; gap: 9px;">
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(236, 164, 164); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(255, 238, 0); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(103, 111, 134); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(8, 207, 221); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    
+                    <!-- item 1 -->
+                    <div class="item" style="width: 270px;">
+                        <div class="img">
+                            <img height="350px" src="./assets/featuresProductsImages/image copy 7.png" alt="">
+                        </div>
+                        <div class="item-fotter mt-3"
+                            style="display: flex; flex-direction: column; justify-content: center;  align-items: center;">
+
+                            <div class="name" style="font-weight: 600;" > Color print T-shirt </div>
+
+                            <div class="price" style="font-weight: 600; color: grey; display: flex; gap: 15px;"><span>Rs 1900.00  </span> <del>Rs 4000.00</del> </div>
+
+                            <div class="colors" style="display: flex; flex-direction: row; gap: 9px;">
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(30, 170, 12); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(238, 231, 134); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(174, 191, 248); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(227, 174, 238); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    
+                    <!-- item 1 -->
+                    <div class="item" style="width: 270px;">
+                        <div class="img">
+                            <img height="350px" src="./assets/featuresProductsImages/image copy 8.png" alt="">
+                        </div>
+                        <div class="item-fotter mt-3"
+                            style="display: flex; flex-direction: column; justify-content: center;  align-items: center;">
+
+                            <div class="name" style="font-weight: 600;" > Color print T-shirt </div>
+
+                            <div class="price" style="font-weight: 600; color: grey; display: flex; gap: 15px;"><span>Rs 1900.00  </span> <del>Rs 4000.00</del> </div>
+
+                            <div class="colors" style="display: flex; flex-direction: row; gap: 9px;">
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(0, 0, 0); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(102, 95, 0); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(172, 7, 89); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(115, 4, 138); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+            <div class="footer mt-5" style="display: flex; justify-content: center;">
+              
+                <div class="btn px-5 py-3"   style="position: relative; gap: 10px; border-radius:0px ; display: flex; justify-content: center; align-items: center; color: white; background-color: black;  ">
+                    <span>VIEW COLLECTION</span>
+                
+                    <div class="uparrow" style="position: absolute; right: 20px; top: 10px;">
+                            <img style="background-color: black; padding: 5px; border-radius: 50px;"
+                                height="31px" src="./assets/icon/image copy.png" alt="right" />
+                        </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+<!-- page 4 -->
+<div id="page4" style="font-family: 'Open Sans', sans-serif; margin-top: 0px; padding: 0; box-sizing: border-box; color: #333;">
+
+    <header style="background-color: #fff; border-bottom: 1px solid #eee; padding: 10px ; padding-top: 50px;   font-size: 14px; font-weight: 600;  ">
+        
+        
+        <div style="display: flex; flex-direction: row; justify-content: center; gap: 1px;">
+            <span style="margin: 0 15px; font-weight: 700;">Price will increase soon</span>
+            
+           
+            <span style="color: #000; font-size: 12px; margin: 0 15px;">★</span>
+            <span style="margin: 0 15px;">New arrival winter collections</span>
+            <span style="color: #000; font-size: 12px; margin: 0 15px;">★</span>
+            <span style="margin: 0 15px;">New arrival winter collections</span>
+            <span style="color: #000; font-size: 12px; margin: 0 15px;">★</span>
+            <span style="margin: 0 15px;">Designer winter collection</span>
+            <span style="color: #000; font-size: 12px; margin: 0 15px;">★</span>
+            <span style="margin: 0 15px;">Limited time - Price</span>
+        </div>
+    </header>
+
+    <main style="display: flex; max-width: 1500px; margin: 40px auto; background-color: #fff; box-shadow: 0 4px 8px rgba(0,0,0,0.05);  position: relative;">
+     
+    <div class="collectoin_heading rotated-text " style="position: absolute; top: 456px; right: 416px; ">
+<span   style="color: rgb(255, 255, 255); font-weight: 700;  font-size: 120px; ">collection</span>
+    </div>
+
+
+        <div style="flex: 1; padding: 80px 60px; display: flex; flex-direction: column; justify-content: center; background-color: #F7F7F7;">
+           
+            <p style=" font-size: 30px; margin-bottom: 20px; border-bottom: 2px solid #000; line-height: 1; width: 350px;">Feel pretty. <strong style="font-weight: 700;">Feel classy</strong></p>
+
+
+            <h1 style="font-size: 80px; font-weight: 700; color: #000; margin: 10px 0 5px 0;">30% OFF</h1>
+            <p style="font-size: 24px; font-weight: 400; margin-bottom: 30px;">For online purchase</p>
+            <a href="#" style="background-color: #000; color: #fff; text-decoration: none; padding: 12px 25px; font-size: 16px; font-weight: 600; display: inline-block; width: fit-content;">COLLECTION →</a>
+        </div>
+        <div style="flex: 1.5; min-height: 450px;  background-image: url('./assets/discountBanner/discount_banner.png'); overflow: hidden; position: relative;">
+            <img src="" alt="">
+            </div>
+    </main>
+
+    <footer  id="" style="display: flex; justify-content: space-around; align-items: center; padding: 50px 20px; max-width: 1400px; margin: 0 auto 50px auto; ">
+        <div style="font-family: 'Playfair Display', serif; font-size: 30px; font-weight: 700; color: #333; text-transform: uppercase;">Sastra <span style="text-transform: none; font-size: 16px; font-weight: 400; color: #888;">INK</span></div>
+        <div style="font-family: 'Playfair Display', serif; font-size: 30px; font-weight: 700; color: #333; text-transform: uppercase;">Merdon</div>
+        <div style="font-family: 'Playfair Display', serif; font-size: 30px; font-weight: 700; color: #333; text-transform: uppercase;">Yoyag<span style="text-transform: none; font-size: 18px;"> co.</span></div>
+        <div style="font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 400; color: #333; text-transform: uppercase;">AURORA <span style="text-transform: none; font-size: 14px;">FASHION</span></div>
+        <div style="font-family: 'Playfair Display', serif; font-size: 40px; font-weight: 700; color: #333; text-transform: uppercase;">Denzo</div>
+    </footer>
+
+    <!-- to top  icon -->
+    <div style="position: fixed; bottom: 10px; right: 40px; ">
+       <a href="#top">
+         <img height="40px" src="./assets/icon/up_icon.png" alt="">
+       </a>
+    </div>
+
+    <!-- to bottom icon -->
+     <div style="position: fixed; top: 10px; right: 40px; ">
+       <a href="#bottom">
+         <!-- <img height="40px" src="./assets/icon/down_icon.png" alt=""> -->
+       </a>
+    </div>
+
+</div>
+
+
+
+<!-- page5 -->
+
+ <div class="page5 " style="background-color: #F7F7F7;  margin-bottom: 20px; padding-bottom: 100px; padding-top: 100px; padding-left: 220px; padding-right: 220px;  ">
+        <div class="mainP">
+
+
+            <!-- nav header -->
+            <div class="headerT " style="display: flex;  justify-content:space-between">
+
+                <div class="left-nav" style="line-height: 1.3;">
+                    <span style="font-size: 22px; font-weight: 500; color: rgb(121, 117, 117);">We have occasion
+                        covered</span> <br>
+                    <span style="font-size: 40px; font-weight: 600;">Featured products</span>
+                </div>
+
+                <div class="right-nav" style="display: flex; gap: 20px;">
+                    <!-- box -->
+                    <div class="box1"
+                        style=" width: 90px; border: 1px solid rgb(204, 202, 202);  padding: 9px; display: flex; justify-content: center; flex-direction: column; align-items: center;">
+
+                        <span style="font-size: 25px;">1544 </span>
+                        <h6 style="color: gray;">DAY</h6>
+                    </div>
+
+                    <!-- box -->
+                    <div class="box1"
+                        style=" width: 90px; border: 1px solid rgb(204, 202, 202);  padding: 9px; display: flex; justify-content: center; flex-direction: column; align-items: center;">
+
+                        <span style="font-size: 25px;">1544 </span>
+                        <h6 style="color: gray;">DAY</h6>
+                    </div>
+
+                    <!-- box -->
+                    <div class="box1"
+                        style=" width: 90px; border: 1px solid rgb(204, 202, 202);  padding: 9px; display: flex; justify-content: center; flex-direction: column; align-items: center;">
+
+                        <span style="font-size: 25px;">1544 </span>
+                        <h6 style="color: gray;">DAY</h6>
+                    </div>
+
+
+                    <!-- box -->
+                    <div class="box1"
+                        style=" width: 90px; border: 1px solid rgb(204, 202, 202);  padding: 9px; display: flex; justify-content: center; flex-direction: column; align-items: center;">
+
+                        <span style="font-size: 25px;">1544 </span>
+                        <h6 style="color: gray;">DAY</h6>
+                    </div>
+
+
+
+                </div>
+            </div>
+
+
+            <!-- hero -->
+<div class="hero  mt-3">
+    <div class="items" style="display: flex; flex-direction: column; justify-content: center;
+    align-items: start; ">
+
+     
+        
+  <div class="item-row1" style="display: flex; justify-content: center; align-items: center;">
+    
+          <!-- item1 -->
+<div class="item" style="background-color: white; display: flex ; flex-direction: row; justify-content: center; align-items: center;  margin: 7px; width: 330px; padding: 10px; ">
+    <div class="image">
+        <img height="120px" src="./assets/featuresProductsImages/shirtgrey.png"  alt="">
+    </div>
+    <div class="details" style="line-height: 1.3;">
+        <div class="name"  style="font-weight: 500; ">Youngwear shoes</div>
+        <div class="price" style="color: #888;  font-weight: 400;">Rs. 2000.00</div>
+        <div class="rating" style="font-size: 5px;">⭐⭐⭐⭐ </div>
+         <div class="colors" style="display: flex; flex-direction: row; gap: 9px;">
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(245, 0, 0); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(245, 229, 0); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(0, 57, 245); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(204, 0, 245); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+                            </div>
+    </div>
+</div>
+
+<div class="item" style="background-color: white; display: flex ; flex-direction: row; justify-content: center; align-items: center;  margin: 7px; width: 330px; padding: 10px; ">
+    <div class="image">
+        <img height="120px" src="./assets/featuresProductsImages/image.png"  alt="">
+    </div>
+    <div class="details" style="line-height: 1.3;">
+        <div class="name"  style="font-weight: 500; ">Youngwear shoes</div>
+        <div class="price" style="color: #888;  font-weight: 400;">Rs. 2000.00</div>
+        <div class="rating" style="font-size: 5px;">⭐⭐⭐⭐ </div>
+         <div class="colors" style="display: flex; flex-direction: row; gap: 9px;">
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(190, 153, 153); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(156, 151, 69); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(32, 51, 114); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(179, 147, 185); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+                            </div>
+    </div>
+</div>
+
+
+
+<div class="item" style="background-color: white; display: flex ; flex-direction: row; justify-content: center; align-items: center;  margin: 7px; width: 330px; padding: 10px; ">
+    <div class="image">
+        <img height="120px" src="./assets/featuresProductsImages/image copy.png"  alt="">
+    </div>
+    <div class="details" style="line-height: 1.3;">
+        <div class="name"  style="font-weight: 500; ">Youngwear shoes</div>
+        <div class="price" style="color: #888;  font-weight: 400;">Rs. 2000.00</div>
+        <div class="rating" style="font-size: 5px;">⭐⭐⭐⭐ </div>
+         <div class="colors" style="display: flex; flex-direction: row; gap: 9px;">
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(150, 88, 88); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(216, 132, 6); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(0, 57, 245); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(209, 131, 224); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+                            </div>
+    </div>
+</div>
+
+
+<div class="item" style="background-color: white; display: flex ; flex-direction: row; justify-content: center; align-items: center;  margin: 7px; width: 330px; padding: 10px; ">
+    <div class="image">
+        <img height="120px" src="./assets/featuresProductsImages/image copy 8.png"  alt="">
+    </div>
+    <div class="details" style="line-height: 1.3;">
+        <div class="name"  style="font-weight: 500; ">Youngwear shoes</div>
+        <div class="price" style="color: #888;  font-weight: 400;">Rs. 2000.00</div>
+        <div class="rating" style="font-size: 5px;">⭐⭐⭐⭐ </div>
+         <div class="colors" style="display: flex; flex-direction: row; gap: 9px;">
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(245, 0, 0); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(127, 127, 133); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(0, 57, 245); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(6, 211, 68); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+                            </div>
+    </div>
+</div>
+
+  </div>
+
+    <div class="item-row2" style="display: flex; justify-content: center; align-items: center;">
+    
+          <!-- item1 -->
+<div class="item" style="background-color: white; display: flex ; flex-direction: row; justify-content: center; align-items: center;  margin: 7px; width: 330px; padding: 10px; ">
+    <div class="image">
+        <img height="120px" src="./assets/featuresProductsImages/image copy 7.png"  alt="">
+    </div>
+    <div class="details" style="line-height: 1.3;">
+        <div class="name"  style="font-weight: 500; ">Youngwear shoes</div>
+        <div class="price" style="color: #888;  font-weight: 400;">Rs. 2000.00</div>
+        <div class="rating" style="font-size: 5px;">⭐⭐⭐⭐ </div>
+         <div class="colors" style="display: flex; flex-direction: row; gap: 9px;">
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(243, 181, 181); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(245, 229, 0); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(118, 245, 0); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(238, 151, 255); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+                            </div>
+    </div>
+</div>
+
+<div class="item" style="background-color: white; display: flex ; flex-direction: row; justify-content: center; align-items: center;  margin: 7px; width: 330px; padding: 10px; ">
+    <div class="image">
+        <img height="120px" src="./assets/featuresProductsImages/image copy 6.png"  alt="">
+    </div>
+    <div class="details" style="line-height: 1.3;">
+        <div class="name"  style="font-weight: 500; ">Youngwear shoes</div>
+        <div class="price" style="color: #888;  font-weight: 400;">Rs. 2000.00</div>
+        <div class="rating" style="font-size: 5px;">⭐⭐⭐⭐ </div>
+         <div class="colors" style="display: flex; flex-direction: row; gap: 9px;">
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(245, 0, 0); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(238, 235, 187); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(152, 157, 173); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(225, 153, 240); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+                            </div>
+    </div>
+</div>
+
+
+
+<div class="item" style="background-color: white; display: flex ; flex-direction: row; justify-content: center; align-items: center;  margin: 7px; width: 330px; padding: 10px; ">
+    <div class="image">
+        <img height="120px" src="./assets/featuresProductsImages/shirtgrey.png"  alt="">
+    </div>
+    <div class="details" style="line-height: 1.3;">
+        <div class="name"  style="font-weight: 500; ">Youngwear shoes</div>
+        <div class="price" style="color: #888;  font-weight: 400;">Rs. 2000.00</div>
+        <div class="rating" style="font-size: 5px;">⭐⭐⭐⭐ </div>
+         <div class="colors" style="display: flex; flex-direction: row; gap: 9px;">
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(245, 0, 0); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(245, 229, 0); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(0, 57, 245); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(204, 0, 245); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+                            </div>
+    </div>
+</div>
+
+
+<div class="item" style="background-color: white; display: flex ; flex-direction: row; justify-content: center; align-items: center;  margin: 7px; width: 330px; padding: 10px; ">
+    <div class="image">
+        <img height="120px" src="./assets/featuresProductsImages/image copy 5.png"  alt="">
+    </div>
+    <div class="details" style="line-height: 1.3;">
+        <div class="name"  style="font-weight: 500; ">Youngwear shoes</div>
+        <div class="price" style="color: #888;  font-weight: 400;">Rs. 2000.00</div>
+        <div class="rating" style="font-size: 5px;">⭐⭐⭐⭐ </div>
+         <div class="colors" style="display: flex; flex-direction: row; gap: 9px;">
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(255, 229, 229); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(245, 229, 0); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(111, 87, 114); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+
+                                <span style="width: 20px; height: 20px; background-color: rgb(128, 113, 131); display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 50%;"  ></span>
+                            </div>
+    </div>
+</div>
+
+  </div>
+
+  
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+</div>
+            
+
+            
+        </div>
+    </div>
+
+
+    <!-- page 6 -->
+
+<div class="page6 mb-5" style="padding-top: 80px;">
+
+    <!-- header -->
+            <div class="header"
+                style="display: flex; justify-content: center; display: flex; flex-direction: column; align-items: center; line-height: 1.5;">
+                <span style="font-size: 22px; font-weight: 500;  color: grey;">Ubon blog news<br>
+                </span>
+                <span style="font-size: 50px; font-weight: 500;">Blog of fashion </span>
+            </div>
+
+<!--  blog iamges  -->
+           <div class="images" style="display: flex; flex-direction: row; justify-content: center; gap: 40px; padding-left: 80px; padding-right: 80px; padding-top: 130px;  padding-bottom: 150px;">
+
+            <!-- bno -->
+            <div class="image" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 15px; width: 340px;">
+
+            <div class="img">
+                <img src="./assets/blogModal/women.png" width="350px" alt="">
+            </div>
+           
+           
+            <div class="details" style="display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; font-weight: 500;">
+                <div class="infor"  ><span>Latest fashion is what you're offered four times a year by desginers</span></div>
+                <div class="date mt-2" style="color: #888; text-align: start;" >04 June 2022</div>
+            </div>
+           </div>
+
+
+                       <!-- bno -->
+            <div class="image" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 15px; width: 340px;">
+
+            <div class="img">
+                <img src="./assets/blogModal/shoes.png" width="350px" alt="">
+            </div>
+           
+           
+            <div class="details" style="display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; font-weight: 500;">
+                <div class="infor"  ><span>Latest fashion is what you're offered four times a year by desginers</span></div>
+                <div class="date mt-2" style="color: #888; text-align: start;" >04 June 2022</div>
+            </div>
+           </div>
+
+
+                       <!-- bno -->
+            <div class="image" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 15px; width: 340px;">
+
+            <div class="img">
+                <img src="./assets/blogModal/womanBluedress.png" width="350px" alt="">
+            </div>
+           
+           
+            <div class="details" style="display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; font-weight: 500;">
+                <div class="infor"  ><span>Latest fashion is what you're offered four times a year by desginers</span></div>
+                <div class="date mt-2" style="color: #888; text-align: start;" >04 June 2022</div>
+            </div>
+           </div>
+
+
+                       <!-- bno -->
+            <div class="image" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 15px; width: 340px;">
+
+            <div class="img">
+                <img src="./assets/blogModal/whiteshoes.png" width="350px" alt="">
+            </div>
+           
+           
+            <div class="details" style="display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; font-weight: 500;">
+                <div class="infor"  ><span>Lable fashion is not necessarly abotits not about brands.</span></div>
+                <div class="date mt-2" style="color: #888; text-align: start;" >04 June 2022</div>
+            </div>
+           </div>
+
+
+           </div>
+
+
+            <div class="footer"
+                style="display: flex; justify-content: center; display: flex; flex-direction: column;  gap: 20px; align-items: center; line-height: 1.5;">   
+                <span style="font-size: 50px; font-weight: 500;">Subscribe to get 10% discount!</span>
+
+                <div class="
+                
+                emailinput p-2   px-3 " style=" 
+                
+                border-radius: 5px; display: flex;
+                border-radius: 0px;
+                border-bottom: 1px solid rgb(173, 172, 172);
+               border-top: 1px solid rgb(173, 172, 172); 
+                 font-weight: 500;  color: grey; margin-top: 20px;">
+                 <!-- input -->
+                     <input  style="border: none; outline: none; text-decoration: none;  width: 500px; " type="text" placeholder="Enter your email">
+                    
+
+                     <!-- subscribe button -->
+                     <div class="subcribebtn messageicon">
+                        <button style="border: none; background-color: white;"> SUBSCRIBE</button>    
+                    </div>
+                    <!-- message icon -->
+                    <button   id="message_icon" style="border: none; background-color: white; position: relative; bottom: 5px; color: red;" >
+
+                                <img  height="25px" src="./assets/icon/message_icon.png" alt="">
+
+                             </button>
+
+                </div>
+                    
+                     
+            
+            </div>
+
+        </div>
+
+
+
+
+        <!-- page  7 footer -->
+ <main class="page7 footer "  style="font-family: 'Inter', sans-serif; margin: 0; background-color: #ffffff; color: #4b5563;">
+
+<div style="min-height: 100vh; display: flex; flex-direction: column; justify-content: space-between;">
+    <!-- Placeholder for main content -->
+    <main style="flex-grow: 1;"></main>
+
+    <!-- Footer Content -->
+    <footer style="background-color: #f9fafb; padding-top: 4rem;   display: flex; justify-content: center;   align-items: center; flex-direction: column;">
+
+      
+        <!-- 1. Top Features Section -->
+        <section id="bottom" style="    padding-top: 4rem; padding-bottom: 3rem; border-bottom: 1px solid rgb(219, 219, 219); ">
+            <div style="display: flex; gap: 90px; ">
+                
+                <!-- Feature 1: Order Tracking -->
+                <div   style="display: flex; flex-direction: column; align-items: center;  line-height: 0.5;">
+                    <svg style="stroke-width: 1.5; width: 24px; height: 24px; color: #1f2937;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    <h5 style="font-weight: 700; color: #242424; font-size: 1rem;  margin-top: 20px; ">Order tracking</h5>
+                    <p style="font-size: 0.75rem; color: #707070; font-weight: 500; ">Lorem ipsum dolor sit</p>
+                </div>
+                
+                <!-- Feature 2: 90 days return -->
+ <div   style="display: flex; flex-direction: column; align-items: center;  line-height: 0.5;">
+                    <svg style="stroke-width: 1.5; width: 24px; height: 24px; color: #1f2937;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 2v6h-6M2.5 22v-6h6M2 11.5a10 10 0 0 1 18.5-4M22 12.5a10 10 0 0 1-18.5 4"></path></svg>
+                    <h5 style="font-weight: 700; color: #242424; font-size: 1rem;  margin-top: 20px; ">90 days return</h5>
+                    <p style="font-size: 0.75rem; color: #707070; font-weight: 500; ">Lorem ipsum dolor sit</p>
+                </div>
+
+
+                
+                
+                <!-- Feature 3: Money guarantee -->
+     <div   style="display: flex; flex-direction: column; align-items: center;  line-height: 0.5;">
+               <svg style="stroke-width: 1.5; width: 24px; height: 24px; color: #1f2937;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                    <h5 style="font-weight: 700; color: #242424; font-size: 1rem;  margin-top: 20px; ">Money guarantee</h5>
+                    <p style="font-size: 0.75rem; color: #707070; font-weight: 500; ">Lorem ipsum dolor sit</p>
+                </div>
+
+
+              
+              
+              
+                 <!-- Feature 4: Flexible payment -->
+
+<div   style="display: flex; flex-direction: column; align-items: center;  line-height: 0.5;">
+           <svg style="stroke-width: 1.5; width: 24px; height: 24px; color: #1f2937;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
+                    <h5 style="font-weight: 700; color: #242424; font-size: 1rem;  margin-top: 20px; ">Flexible payment</h5>
+                    <p style="font-size: 0.75rem; color: #707070; font-weight: 500; ">Lorem ipsum dolor sit</p>
+                </div>
+
+
+     
+
+
+                
+                
+                <!-- Feature 5: Secure checkout -->
+
+                <div   style="display: flex; flex-direction: column; align-items: center;  line-height: 0.5;">
+          <svg style="stroke-width: 1.5; width: 24px; height: 24px; color: #1f2937;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="M9 12l2 2 4-4"></path></svg>
+                    <h5 style="font-weight: 700; color: #242424; font-size: 1rem;  margin-top: 20px; ">Secure checkout</h5>
+                    <p style="font-size: 0.75rem; color: #707070; font-weight: 500; ">Lorem ipsum dolor sit</p>
+                </div>
+
+                
+
+
+
+
+
+            </div>
+        </section>
+
+
+
+
+        <!-- 2. Main Footer Links Section -->
+        <section style="max-width: 1524px; margin-left: auto; margin-right: auto; padding-left: 4rem; padding-right: 4rem; padding-top: 3rem; padding-bottom: 4rem;">
+            <div style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 2rem;">
+                
+                <!-- Column 1: MY ACCOUNT -->
+                <div>
+                    <h4 style="font-size: 0.875rem; font-weight: 700; letter-spacing: 0.05em; color: #1f2937; margin-bottom: 1rem; margin-top: 0;">MY ACCOUNT</h4>
+                    <ul style="list-style: none; padding: 0; margin: 0; font-weight: 600;">
+                        <li style="margin-bottom: 0.5rem; font-size: 0.875rem;"><a href="#" style="text-decoration: none; color: inherit;">My account</a></li>
+                        <li style="margin-bottom: 0.5rem; font-size: 0.875rem;"><a href="#" style="text-decoration: none; color: inherit;">My cart</a></li>
+                        <li style="margin-bottom: 0.5rem; font-size: 0.875rem;"><a href="#" style="text-decoration: none; color: inherit;">Wishlist</a></li>
+                        <li style="margin-bottom: 0.5rem; font-size: 0.875rem;"><a href="#" style="text-decoration: none; color: inherit;">Order history</a></li>
+                        <li style="margin-bottom: 0.5rem; font-size: 0.875rem;"><a href="#" style="text-decoration: none; color: inherit;">Return policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 2: OUR LEGAL -->
+                <div>
+                    <h4 style="font-size: 0.875rem; font-weight: 700; letter-spacing: 0.05em; color: #1f2937; margin-bottom: 1rem; margin-top: 0;">OUR LEGAL</h4>
+                    <ul style="list-style: none; padding: 0; margin: 0; font-weight: 600;">
+                        <li style="margin-bottom: 0.5rem; font-size: 0.875rem;"><a href="#" style="text-decoration: none; color: inherit;">Terms & condition</a></li>
+                        <li style="margin-bottom: 0.5rem; font-size: 0.875rem;"><a href="#" style="text-decoration: none; color: inherit;">Accessibility</a></li>
+                        <li style="margin-bottom: 0.5rem; font-size: 0.875rem;"><a href="#" style="text-decoration: none; color: inherit;">About us</a></li>
+                        <li style="margin-bottom: 0.5rem; font-size: 0.875rem;"><a href="#" style="text-decoration: none; color: inherit;">Track order</a></li>
+                        <li style="margin-bottom: 0.5rem; font-size: 0.875rem;"><a href="#" style="text-decoration: none; color: inherit;">Store location</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: INFORMATION -->
+                <div>
+                    <h4 style="font-size: 0.875rem; font-weight: 700; letter-spacing: 0.05em; color: #1f2937; margin-bottom: 1rem; margin-top: 0;">INFORMATION</h4>
+                    <ul style="list-style: none; padding: 0; margin: 0; font-weight: 600;">
+                        <li style="margin-bottom: 0.5rem; font-size: 0.875rem;"><a href="#" style="text-decoration: none; color: inherit;">Our story</a></li>
+                        <li style="margin-bottom: 0.5rem; font-size: 0.875rem;"><a href="#" style="text-decoration: none; color: inherit;">Keep in touch</a></li>
+                        <li style="margin-bottom: 0.5rem; font-size: 0.875rem;"><a href="#" style="text-decoration: none; color: inherit;">Privacy policy</a></li>
+                        <li style="margin-bottom: 0.5rem; font-size: 0.875rem;"><a href="#" style="text-decoration: none; color: inherit;">Refund policy</a></li>
+                        <li style="margin-bottom: 0.5rem; font-size: 0.875rem;"><a href="#" style="text-decoration: none; color: inherit;">Faq's</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: CONTACT US -->
+                <div>
+                    <h4 style="font-size: 0.875rem; font-weight: 700; letter-spacing: 0.05em; color: #1f2937; margin-bottom: 1rem; margin-top: 0;">CONTACT US</h4>
+                    <ul style="list-style: none; padding: 0; margin: 0;">
+                        <li style="margin-bottom: 0.5rem; font-size: 0.875rem;"><p style="font-weight: 500; color: grey; margin: 0;">+1234 567 890</p></li>
+                        <li style="margin-bottom: 0.5rem; font-size: 0.875rem;"><p style="margin: 0;"><a href="mailto:info@domain.com" style="text-decoration: none; color: inherit; font-weight: 700;">info@domain.com</a></p></li>
+                        <li style="margin-bottom: 0.5rem; font-size: 0.875rem; margin-top: 1rem; padding-top: 0.25rem;"><p style="font-weight: 500; color: grey; margin: 0;">We're located in Australia</p></li>
+                        <li style="margin-bottom: 0.5rem; font-size: 0.875rem;"><p style="font-weight: 500; color: grey; margin: 0;">Custom care hours</p></li>
+                        <li style="margin-bottom: 0.5rem; font-size: 0.875rem;"><p style="font-weight: 500; color: grey; margin: 0;">3:00 PM - 11:30 PM</p></li>
+                    </ul>
+                </div>
+
+                <!-- Column 5: OUR INSTAGRAM -->
+                <div>
+                    <h4 style="font-size: 0.875rem; font-weight: 700; letter-spacing: 0.05em; color: #1f2937; margin-bottom: 1rem; margin-top: 0;">OUR INSTAGRAM</h4>
+                    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.5rem; width: 12rem;">
+                        <!-- Placeholder Images -->
+                        <img src="https://placehold.co/100x100/A0A0A0/FFFFFF?text=PIC" alt="Instagram Image 1" style="max-width: 100%; height: auto; object-fit: cover; border-radius: 2px;">
+                        <img src="https://placehold.co/100x100/A0A0A0/FFFFFF?text=PIC" alt="Instagram Image 2" style="max-width: 100%; height: auto; object-fit: cover; border-radius: 2px;">
+                        <img src="https://placehold.co/100x100/A0A0A0/FFFFFF?text=PIC" alt="Instagram Image 3" style="max-width: 100%; height: auto; object-fit: cover; border-radius: 2px;">
+                        <img src="https://placehold.co/100x100/A0A0A0/FFFFFF?text=PIC" alt="Instagram Image 4" style="max-width: 100%; height: auto; object-fit: cover; border-radius: 2px;">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 3. Copyright and Payment Logos -->
+        <div style="background-color: #f9fafb; padding-top: 1.5rem; padding-bottom: 1.5rem;">
+            <div style=" display: flex; justify-content: space-between; align-items: center; font-size: 0.875rem; color: #6b7280; gap: 720px;">
+                <!-- Copyright -->
+                <p style="order: 1; margin: 0; font-weight: 500;">Copyright &copy; 2025 by spacingtech</p>
+                
+                <!-- Payment Logos (Using inline style for required colors) -->
+                <div style="display: flex; gap: 0.5rem; font-size: 1.25rem; order: 2;">
+                    <!-- Visa -->
+                    <span title="Visa" style=" color:#1a1f71; font-weight: bold; ">VISA</span>
+                    <!-- Mastercard -->
+                    <span title="Mastercard" style="color:#e94303; font-weight: bold;">MC</span>
+                    <!-- Amex -->
+                    <span title="Amex" style="color:#007bc1; font-weight: bold;">Amex</span>
+                    <!-- PayPal -->
+                    <span title="PayPal" style="color:#003087; font-weight: bold;">PayPal</span>
+                    <!-- Discover -->
+                    <span title="Discover" style="color:#ff6000; font-weight: bold;">Dsc</span>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+</div>
+
+</main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+
+
+
+
+    <!-- script  -->
+    <script src="script.js"></script>
+
+
+
+
+
+
+
+</body>
+
+</html>
